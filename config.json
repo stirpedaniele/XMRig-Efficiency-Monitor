@@ -1,0 +1,13 @@
+{
+    "interval": 1,
+    "xmrig": {
+        "url": "http://127.0.0.1:18088/2/summary"
+    },
+    "cpu": {
+        "temperature_path": "/sys/class/hwmon/hwmon1/temp1_input",
+        "power_mode": "energy_uj",
+        "energy_path": "/sys/class/powercap/intel-rapl:0/energy_uj",
+        "energy_max_path": "/sys/class/powercap/intel-rapl:0/max_energy_range_uj",
+        "power_path": null
+    }
+}
