@@ -36,7 +36,7 @@ The application uses `config.json` to identify the hardware monitoring interface
         "url": "http://127.0.0.1:18088/2/summary"
     },
     "cpu": {
-        "temperature_path": "/sys/class/hwmon/hwmon1/temp1_input",
+        "temperature_path": "/sys/class/hwmon/hwmon3/temp1_input",
         "power_mode": "energy_uj",
         "energy_path": "/sys/class/powercap/intel-rapl:0/energy_uj",
         "energy_max_path": "/sys/class/powercap/intel-rapl:0/max_energy_range_uj",
@@ -68,7 +68,7 @@ Make sure that the HTTP API is enabled in your XMRig configuration and that the 
 ### 3. CPU Temperature Path
 
 ```json
-"temperature_path": "/sys/class/hwmon/hwmon1/temp1_input"
+"temperature_path": "/sys/class/hwmon/hwmon3/temp1_input"
 ```
 
 Specifies the Linux system file containing the CPU temperature.
@@ -143,7 +143,7 @@ Use the paths belonging to the CPU package you want to monitor.
 "power_mode": "power_uw",
 "energy_path": null,
 "energy_max_path": null,
-"power_path": "/sys/class/hwmon/hwmon1/power1_input"
+"power_path": "/sys/class/hwmon/hwmon3/power1_input"
 ```
 
 This mode reads instantaneous power consumption directly from a hardware monitoring interface.
